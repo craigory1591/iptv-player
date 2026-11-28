@@ -1,26 +1,26 @@
 {
     "android":  {
-                    "versionCode":  6,
-                    "versionName":  "1.0.5",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.5/IPTV-Player-1.0.5.apk",
-                    "sha256":  "81965939159ce58b01a8cbd7483880cba781f22d609e59fe03ff20889c915a0f",
-                    "size":  5481604,
-                    "notes":  "From now on most updates download without reinstalling, so the Fire TV icon stays put"
+                    "versionCode":  7,
+                    "versionName":  "1.0.9",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.9/IPTV-Player-1.0.9.apk",
+                    "sha256":  "c7dcbd068305fc0428e3f2a3c638605cb311e4aae14ab6adb3262b1cf5d7a1ea",
+                    "size":  5483698,
+                    "notes":  "When an episode finishes the next one starts by itself (carries on into the next season). The back and forward buttons on the TV / phone player now go to the previous / next episode."
                 },
     "ui":  {
-               "version":  "1.0.8",
+               "version":  "1.0.9",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.8/IPTV-Player-Screens-1.0.8.zip",
-               "sha256":  "a3b25512e4c0d8da898351fb8c4ff0812d0082db76b51f22917afc27b2cabebf",
-               "size":  34120,
-               "notes":  "Home: Recently watched channels - click one to go straight back to it (synced on every device)"
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.9/IPTV-Player-Screens-1.0.9.zip",
+               "sha256":  "6ef47fbec2b540db060b88f512a2c3d467f6f48c2fb69b79f88b1108f55de756",
+               "size":  34571,
+               "notes":  "When an episode finishes the next one starts by itself (carries on into the next season). The back and forward buttons on the TV / phone player now go to the previous / next episode."
            },
     "windows":  {
-                    "version":  "1.0.8",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.8/IPTV-Player-Windows-1.0.8.zip",
-                    "sha256":  "cd6012db98ccfede09ac2cb62c326461923ad7fc7622f160de270b3c9b2b0991",
-                    "size":  59938,
-                    "notes":  "Home: Recently watched channels - click one to go straight back to it (synced on every device)"
+                    "version":  "1.0.9",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.9/IPTV-Player-Windows-1.0.9.zip",
+                    "sha256":  "6430329bf4c9b7c44212b6cbb45b5ce26bf036dd5bb51fb9f3e5bf9fa525aead",
+                    "size":  60382,
+                    "notes":  "When an episode finishes the next one starts by itself (carries on into the next season). The back and forward buttons on the TV / phone player now go to the previous / next episode."
                 },
-    "published":  "2026-11-28T17:28:45Z"
+    "published":  "2026-11-28T19:23:56Z"
 }
