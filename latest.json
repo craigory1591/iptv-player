@@ -1,18 +1,26 @@
 {
     "android":  {
-                    "versionCode":  5,
-                    "versionName":  "1.0.4",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.4/IPTV-Player-1.0.4.apk",
-                    "sha256":  "5ec3d0a211977f8b95a3d5c765cd28364665f0b649c220177695595572236a99",
-                    "size":  5477028,
-                    "notes":  "Remove button on Continue watching (and Clear all); items drop off after 48 hours (change in Settings); link another account\u0027s favourites with \u0027Share favourites with\u0027 in Edit playlist"
+                    "versionCode":  6,
+                    "versionName":  "1.0.5",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.5/IPTV-Player-1.0.5.apk",
+                    "sha256":  "81965939159ce58b01a8cbd7483880cba781f22d609e59fe03ff20889c915a0f",
+                    "size":  5481604,
+                    "notes":  "From now on most updates download without reinstalling, so the Fire TV icon stays put"
                 },
+    "ui":  {
+               "version":  "1.0.5",
+               "minCode":  6,
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.5/IPTV-Player-Screens-1.0.5.zip",
+               "sha256":  "701d5804b967073271f43eec6975332fda96f0d529f186aa4bb54085a9111cae",
+               "size":  33154,
+               "notes":  "From now on most updates download without reinstalling, so the Fire TV icon stays put"
+           },
     "windows":  {
-                    "version":  "1.0.4",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.4/IPTV-Player-Windows-1.0.4.zip",
-                    "sha256":  "0fcd9bc598028f751858cd233de962daebea111ff7fadbc91aed536c177456ad",
-                    "size":  58801,
-                    "notes":  "Remove button on Continue watching (and Clear all); items drop off after 48 hours (change in Settings); link another account\u0027s favourites with \u0027Share favourites with\u0027 in Edit playlist"
+                    "version":  "1.0.5",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.5/IPTV-Player-Windows-1.0.5.zip",
+                    "sha256":  "362fa40064c57b82ecef555d0aab39c2fd90de6ce1afb1cfc3cd5ad13e6b1efd",
+                    "size":  58972,
+                    "notes":  "From now on most updates download without reinstalling, so the Fire TV icon stays put"
                 },
-    "published":  "2026-11-28T17:08:15Z"
+    "published":  "2026-11-28T17:15:05Z"
 }
