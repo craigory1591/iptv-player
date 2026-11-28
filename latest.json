@@ -1,0 +1,18 @@
+{
+    "android":  {
+                    "versionCode":  2,
+                    "versionName":  "1.0.1",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.1/IPTV-Player-1.0.1.apk",
+                    "sha256":  "c24d270da5f0ff95e722e8898efa934b6c63e8c11d98c1c9377784f25a15b2d3",
+                    "size":  5472740,
+                    "notes":  "Update button: new versions now install from inside the app"
+                },
+    "windows":  {
+                    "version":  "1.0.1",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.1/IPTV-Player-Windows-1.0.1.zip",
+                    "sha256":  "5da62716e67a76eb08d9aa408274a4dca266b5f8c81b590dd1fd9064eb92668a",
+                    "size":  55851,
+                    "notes":  "Update button: new versions now install from inside the app"
+                },
+    "published":  "2026-11-28T16:30:59Z"
+}
