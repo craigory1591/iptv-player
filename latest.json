@@ -8,19 +8,19 @@
                     "notes":  "From now on most updates download without reinstalling, so the Fire TV icon stays put"
                 },
     "ui":  {
-               "version":  "1.0.5",
+               "version":  "1.0.6",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.5/IPTV-Player-Screens-1.0.5.zip",
-               "sha256":  "701d5804b967073271f43eec6975332fda96f0d529f186aa4bb54085a9111cae",
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.6/IPTV-Player-Screens-1.0.6.zip",
+               "sha256":  "7238893a81ea7de73f61f664ef8621adadf344833e0011f7f6daf488fb82f076",
                "size":  33154,
-               "notes":  "From now on most updates download without reinstalling, so the Fire TV icon stays put"
+               "notes":  "Screens update (no reinstall needed)"
            },
     "windows":  {
-                    "version":  "1.0.5",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.5/IPTV-Player-Windows-1.0.5.zip",
-                    "sha256":  "362fa40064c57b82ecef555d0aab39c2fd90de6ce1afb1cfc3cd5ad13e6b1efd",
+                    "version":  "1.0.6",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.6/IPTV-Player-Windows-1.0.6.zip",
+                    "sha256":  "87575055f2d88f3335880d1237b1839e85b7a7fb077d451a3e1e7d6c5938eac0",
                     "size":  58972,
-                    "notes":  "From now on most updates download without reinstalling, so the Fire TV icon stays put"
+                    "notes":  "Screens update (no reinstall needed)"
                 },
-    "published":  "2026-11-28T17:15:05Z"
+    "published":  "2026-11-28T17:15:17Z"
 }
