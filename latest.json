@@ -8,19 +8,19 @@
                     "notes":  "From now on most updates download without reinstalling, so the Fire TV icon stays put"
                 },
     "ui":  {
-               "version":  "1.0.6",
+               "version":  "1.0.7",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.6/IPTV-Player-Screens-1.0.6.zip",
-               "sha256":  "7238893a81ea7de73f61f664ef8621adadf344833e0011f7f6daf488fb82f076",
-               "size":  33154,
-               "notes":  "Screens update (no reinstall needed)"
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.7/IPTV-Player-Screens-1.0.7.zip",
+               "sha256":  "72c8ddd56c3a99002329b6d27845432277d8a6597c7bad32b4709e2f69e67086",
+               "size":  33282,
+               "notes":  "Phone: the player\u0027s title bar and back arrow no longer stay on screen after leaving full screen"
            },
     "windows":  {
-                    "version":  "1.0.6",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.6/IPTV-Player-Windows-1.0.6.zip",
-                    "sha256":  "87575055f2d88f3335880d1237b1839e85b7a7fb077d451a3e1e7d6c5938eac0",
-                    "size":  58972,
-                    "notes":  "Screens update (no reinstall needed)"
+                    "version":  "1.0.7",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.7/IPTV-Player-Windows-1.0.7.zip",
+                    "sha256":  "c61108fde032434ca9f8d4110f7d17995e730c99d02afa8a1845ca36ee1eb87b",
+                    "size":  59100,
+                    "notes":  "Phone: the player\u0027s title bar and back arrow no longer stay on screen after leaving full screen"
                 },
-    "published":  "2026-11-28T17:15:17Z"
+    "published":  "2026-11-28T17:23:55Z"
 }
