@@ -1,18 +1,18 @@
 {
     "android":  {
-                    "versionCode":  3,
-                    "versionName":  "1.0.2",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.2/IPTV-Player-1.0.2.apk",
-                    "sha256":  "1b57d77f2c526c1a425edb578e5a6ff0d76d0588bdec4a1c3be0bae32421061b",
-                    "size":  5474896,
-                    "notes":  "Back arrow on the full-screen player (phones), better preview on the Fold, favourites and resume places shared between devices on the same playlist"
+                    "versionCode":  4,
+                    "versionName":  "1.0.3",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.3/IPTV-Player-1.0.3.apk",
+                    "sha256":  "06bd8c38d690cab62698aba92f8342fe207b31c1abe49c0c1c92a61070faeef3",
+                    "size":  5475570,
+                    "notes":  "Favourites, resume places and watched episodes now update live on every device on the same account (even if the devices use different server addresses)"
                 },
     "windows":  {
-                    "version":  "1.0.2",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.2/IPTV-Player-Windows-1.0.2.zip",
-                    "sha256":  "746adb7376a9cc370d31d781b66ee4712ea157bdb9dc35d8888c18e59c735ba4",
-                    "size":  56551,
-                    "notes":  "Back arrow on the full-screen player (phones), better preview on the Fold, favourites and resume places shared between devices on the same playlist"
+                    "version":  "1.0.3",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.3/IPTV-Player-Windows-1.0.3.zip",
+                    "sha256":  "fe325a9958ab03cedba0cc10eb7f185b82adf02051c0d784bbba37da49d586cf",
+                    "size":  57649,
+                    "notes":  "Favourites, resume places and watched episodes now update live on every device on the same account (even if the devices use different server addresses)"
                 },
-    "published":  "2026-11-28T16:52:10Z"
+    "published":  "2026-11-28T17:01:09Z"
 }
