@@ -8,19 +8,19 @@
                     "notes":  "From now on most updates download without reinstalling, so the Fire TV icon stays put"
                 },
     "ui":  {
-               "version":  "1.0.7",
+               "version":  "1.0.8",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.7/IPTV-Player-Screens-1.0.7.zip",
-               "sha256":  "72c8ddd56c3a99002329b6d27845432277d8a6597c7bad32b4709e2f69e67086",
-               "size":  33282,
-               "notes":  "Phone: the player\u0027s title bar and back arrow no longer stay on screen after leaving full screen"
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.8/IPTV-Player-Screens-1.0.8.zip",
+               "sha256":  "a3b25512e4c0d8da898351fb8c4ff0812d0082db76b51f22917afc27b2cabebf",
+               "size":  34120,
+               "notes":  "Home: Recently watched channels - click one to go straight back to it (synced on every device)"
            },
     "windows":  {
-                    "version":  "1.0.7",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.7/IPTV-Player-Windows-1.0.7.zip",
-                    "sha256":  "c61108fde032434ca9f8d4110f7d17995e730c99d02afa8a1845ca36ee1eb87b",
-                    "size":  59100,
-                    "notes":  "Phone: the player\u0027s title bar and back arrow no longer stay on screen after leaving full screen"
+                    "version":  "1.0.8",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.8/IPTV-Player-Windows-1.0.8.zip",
+                    "sha256":  "cd6012db98ccfede09ac2cb62c326461923ad7fc7622f160de270b3c9b2b0991",
+                    "size":  59938,
+                    "notes":  "Home: Recently watched channels - click one to go straight back to it (synced on every device)"
                 },
-    "published":  "2026-11-28T17:23:55Z"
+    "published":  "2026-11-28T17:28:45Z"
 }
