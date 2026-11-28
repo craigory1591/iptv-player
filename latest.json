@@ -1,18 +1,18 @@
 {
     "android":  {
-                    "versionCode":  2,
-                    "versionName":  "1.0.1",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.1/IPTV-Player-1.0.1.apk",
-                    "sha256":  "c24d270da5f0ff95e722e8898efa934b6c63e8c11d98c1c9377784f25a15b2d3",
-                    "size":  5472740,
-                    "notes":  "Update button: new versions now install from inside the app"
+                    "versionCode":  3,
+                    "versionName":  "1.0.2",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.2/IPTV-Player-1.0.2.apk",
+                    "sha256":  "1b57d77f2c526c1a425edb578e5a6ff0d76d0588bdec4a1c3be0bae32421061b",
+                    "size":  5474896,
+                    "notes":  "Back arrow on the full-screen player (phones), better preview on the Fold, favourites and resume places shared between devices on the same playlist"
                 },
     "windows":  {
-                    "version":  "1.0.1",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.1/IPTV-Player-Windows-1.0.1.zip",
-                    "sha256":  "5da62716e67a76eb08d9aa408274a4dca266b5f8c81b590dd1fd9064eb92668a",
-                    "size":  55851,
-                    "notes":  "Update button: new versions now install from inside the app"
+                    "version":  "1.0.2",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.2/IPTV-Player-Windows-1.0.2.zip",
+                    "sha256":  "746adb7376a9cc370d31d781b66ee4712ea157bdb9dc35d8888c18e59c735ba4",
+                    "size":  56551,
+                    "notes":  "Back arrow on the full-screen player (phones), better preview on the Fold, favourites and resume places shared between devices on the same playlist"
                 },
-    "published":  "2026-11-28T16:30:59Z"
+    "published":  "2026-11-28T16:52:10Z"
 }
