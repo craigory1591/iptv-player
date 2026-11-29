@@ -8,19 +8,19 @@
                     "notes":  "Play/pause on the Fire TV remote (and OK) now pauses and plays films and episodes. When an episode finishes the next one starts by itself (into the next season too). The back and forward buttons on the player go to the previous / next episode."
                 },
     "ui":  {
-               "version":  "1.0.13",
+               "version":  "1.0.14",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.13/IPTV-Player-Screens-1.0.13.zip",
-               "sha256":  "147673ea01ef4dea2c8e0a29aba393dadc66107f02ec08656d41392fb7ff56e8",
-               "size":  36284,
-               "notes":  "Windows: Settings \u003e Sound for screen sharing has a delay slider for the shared sound, so the Watch Party\u0027s voices line up with the lips. What you hear is not delayed."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.14/IPTV-Player-Screens-1.0.14.zip",
+               "sha256":  "45ac5dd04167a12d2ab8901967030a7c0e66bd70cfe1d2eef0095ebe9fa85ff4",
+               "size":  36449,
+               "notes":  "Windows: fixes the voices being out of step with the lips. The player plays its sound itself again; the screen-sharing copy is a separate tap of the sound."
            },
     "windows":  {
-                    "version":  "1.0.13",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.13/IPTV-Player-Windows-1.0.13.zip",
-                    "sha256":  "1bd0633594de2f3f9004b32fdb78621ef290e3bbd42b9659cca32fb50abf520a",
-                    "size":  65080,
-                    "notes":  "Windows: Settings \u003e Sound for screen sharing has a delay slider for the shared sound, so the Watch Party\u0027s voices line up with the lips. What you hear is not delayed."
+                    "version":  "1.0.14",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.14/IPTV-Player-Windows-1.0.14.zip",
+                    "sha256":  "0b95d4e4229921868caaf852e86424abeb90728c9e406beb6aff9a7cd14eb91d",
+                    "size":  65245,
+                    "notes":  "Windows: fixes the voices being out of step with the lips. The player plays its sound itself again; the screen-sharing copy is a separate tap of the sound."
                 },
-    "published":  "2026-11-29T06:27:41Z"
+    "published":  "2026-11-29T06:29:06Z"
 }
