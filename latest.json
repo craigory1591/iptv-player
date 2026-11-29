@@ -8,19 +8,19 @@
                     "notes":  "Play/pause on the Fire TV remote (and OK) now pauses and plays films and episodes. When an episode finishes the next one starts by itself (into the next season too). The back and forward buttons on the player go to the previous / next episode."
                 },
     "ui":  {
-               "version":  "1.0.11",
+               "version":  "1.0.12",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.11/IPTV-Player-Screens-1.0.11.zip",
-               "sha256":  "9e4d99ae527ef2d2bd859538c47f58fe92ca2f0b4683f5b30fbf2bf210a6fbab",
-               "size":  34572,
-               "notes":  "Windows: minimise sends the player behind your other windows instead of really minimising it, so screen sharing it (Chat Asylum Watch Party) keeps going. Click its taskbar button to bring it back."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.12/IPTV-Player-Screens-1.0.12.zip",
+               "sha256":  "c3710e2397fa267ca291be1fd7d2e0a246969251a37b5b377988142740f883e7",
+               "size":  35861,
+               "notes":  "Windows: Settings \u003e Sound for screen sharing sends a copy of the player\u0027s sound to another device (e.g. CABLE Input for a Chat Asylum Watch Party) while you hear it normally with no delay. The volume mixer shows IPTV Player instead of Microsoft Edge WebView2."
            },
     "windows":  {
-                    "version":  "1.0.11",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.11/IPTV-Player-Windows-1.0.11.zip",
-                    "sha256":  "ece25c05fef6edc0e3487b25564339f60c1df7668e0cf4c05b6724df732afe1d",
-                    "size":  61389,
-                    "notes":  "Windows: minimise sends the player behind your other windows instead of really minimising it, so screen sharing it (Chat Asylum Watch Party) keeps going. Click its taskbar button to bring it back."
+                    "version":  "1.0.12",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.12/IPTV-Player-Windows-1.0.12.zip",
+                    "sha256":  "0c624b513300e5c01cf742f585fadde90ebe28571ff1490f78610bda9944381e",
+                    "size":  64657,
+                    "notes":  "Windows: Settings \u003e Sound for screen sharing sends a copy of the player\u0027s sound to another device (e.g. CABLE Input for a Chat Asylum Watch Party) while you hear it normally with no delay. The volume mixer shows IPTV Player instead of Microsoft Edge WebView2."
                 },
-    "published":  "2026-11-29T06:07:18Z"
+    "published":  "2026-11-29T06:19:57Z"
 }
