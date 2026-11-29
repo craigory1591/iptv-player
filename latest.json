@@ -1,26 +1,26 @@
 {
-    "android":  {
-                    "versionCode":  8,
-                    "versionName":  "1.0.10",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.10/IPTV-Player-1.0.10.apk",
-                    "sha256":  "4fc76d46c3518f5f4770da343f7d8ff240533b62d0e5310d64be73a2cffde7ef",
-                    "size":  5483556,
-                    "notes":  "Play/pause on the Fire TV remote (and OK) now pauses and plays films and episodes. When an episode finishes the next one starts by itself (into the next season too). The back and forward buttons on the player go to the previous / next episode."
-                },
-    "ui":  {
-               "version":  "1.0.15",
-               "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.15/IPTV-Player-Screens-1.0.15.zip",
-               "sha256":  "24695c355417c348f1a5e939d6fc21458dd72c15b3b6fa520f73900ca05f22e0",
-               "size":  34572,
-               "notes":  "Back to how 1.0.10 was: the sound-copy, minimise and volume mixer changes from 1.0.11-1.0.14 are taken out."
-           },
-    "windows":  {
-                    "version":  "1.0.15",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.15/IPTV-Player-Windows-1.0.15.zip",
-                    "sha256":  "cb765352637362f6c8dd886fd2df32b1f8ccf35fe6719131f277d5266509b7dc",
-                    "size":  60384,
-                    "notes":  "Back to how 1.0.10 was: the sound-copy, minimise and volume mixer changes from 1.0.11-1.0.14 are taken out."
-                },
-    "published":  "2026-11-29T06:36:39Z"
+    "android": {
+        "versionCode": 8,
+        "versionName": "1.0.10",
+        "url": "https://github.com/craigory1591/iptv-player/releases/download/v1.0.10/IPTV-Player-1.0.10.apk",
+        "sha256": "4fc76d46c3518f5f4770da343f7d8ff240533b62d0e5310d64be73a2cffde7ef",
+        "size": 5483556,
+        "notes": "Play/pause on the Fire TV remote (and OK) now pauses and plays films and episodes. When an episode finishes the next one starts by itself (into the next season too). The back and forward buttons on the player go to the previous / next episode."
+    },
+    "ui": {
+        "version": "1.0.10",
+        "minCode": 6,
+        "url": "https://github.com/craigory1591/iptv-player/releases/download/v1.0.10/IPTV-Player-Screens-1.0.10.zip",
+        "sha256": "a7f34dcac441c2e83a3b0dabfa67ab68eedc908616e7434d8453ade9779d6117",
+        "size": 34572,
+        "notes": "Back to version 1.0.10."
+    },
+    "windows": {
+        "version": "1.0.10",
+        "url": "https://github.com/craigory1591/iptv-player/releases/download/v1.0.10/IPTV-Player-Windows-1.0.10.zip",
+        "sha256": "be082e06ca93c0dec3950d0e09d140b257c86fa3e9b164a6f8f28f6114860c2c",
+        "size": 60384,
+        "notes": "Back to version 1.0.10."
+    },
+    "published": "2026-11-29T06:36:39Z"
 }
