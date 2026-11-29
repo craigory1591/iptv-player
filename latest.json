@@ -8,19 +8,19 @@
                     "notes":  "Play/pause on the Fire TV remote (and OK) now pauses and plays films and episodes. When an episode finishes the next one starts by itself (into the next season too). The back and forward buttons on the player go to the previous / next episode."
                 },
     "ui":  {
-               "version":  "1.0.16",
+               "version":  "1.0.17",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.16/IPTV-Player-Screens-1.0.16.zip",
-               "sha256":  "a5e082b16274e88c6208165466a23746ed94c5b648bd70723f6fde4c2e3f397f",
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.17/IPTV-Player-Screens-1.0.17.zip",
+               "sha256":  "8c2b5fb63fc6b072cdf625297659ca3b8ab28265d551f83231f4d3c38d6997fc",
                "size":  34745,
-               "notes":  "Windows: films and episodes the provider gives no length for are measured, so the time, the moving progress bar and skipping along the bar work."
+               "notes":  "Windows: skipping or resuming (Continue watching) keeps the sound in step with the lips. The sound used to start at the exact second while the picture started on the key frame before it."
            },
     "windows":  {
-                    "version":  "1.0.16",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.16/IPTV-Player-Windows-1.0.16.zip",
-                    "sha256":  "bfa1d50f6b0026fd5d4df9ad9c225f19d3f527e36fa7b7e4f9ab42aa4776409b",
-                    "size":  60899,
-                    "notes":  "Windows: films and episodes the provider gives no length for are measured, so the time, the moving progress bar and skipping along the bar work."
+                    "version":  "1.0.17",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.17/IPTV-Player-Windows-1.0.17.zip",
+                    "sha256":  "5f6f892c6c2c1655544429ec2f21c3314303d1a2cde7d6987feebd2f84bc8d82",
+                    "size":  61036,
+                    "notes":  "Windows: skipping or resuming (Continue watching) keeps the sound in step with the lips. The sound used to start at the exact second while the picture started on the key frame before it."
                 },
-    "published":  "2026-11-29T06:48:06Z"
+    "published":  "2026-11-29T06:57:28Z"
 }
