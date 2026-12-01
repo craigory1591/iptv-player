@@ -1,26 +1,26 @@
 {
-    "android": {
-        "versionCode": 8,
-        "versionName": "1.0.10",
-        "url": "https://github.com/craigory1591/iptv-player/releases/download/v1.0.10/IPTV-Player-1.0.10.apk",
-        "sha256": "4fc76d46c3518f5f4770da343f7d8ff240533b62d0e5310d64be73a2cffde7ef",
-        "size": 5483556,
-        "notes": "Play/pause on the Fire TV remote (and OK) now pauses and plays films and episodes. When an episode finishes the next one starts by itself (into the next season too). The back and forward buttons on the player go to the previous / next episode."
-    },
-    "ui": {
-        "version": "1.0.10",
-        "minCode": 6,
-        "url": "https://github.com/craigory1591/iptv-player/releases/download/v1.0.10/IPTV-Player-Screens-1.0.10.zip",
-        "sha256": "a7f34dcac441c2e83a3b0dabfa67ab68eedc908616e7434d8453ade9779d6117",
-        "size": 34572,
-        "notes": "Version 1.0.10."
-    },
-    "windows": {
-        "version": "1.0.17",
-        "url": "https://github.com/craigory1591/iptv-player/releases/download/v1.0.17/IPTV-Player-Windows-1.0.17.zip",
-        "sha256": "5f6f892c6c2c1655544429ec2f21c3314303d1a2cde7d6987feebd2f84bc8d82",
-        "size": 61036,
-        "notes": "Windows: skipping or resuming (Continue watching) keeps the sound in step with the lips. The sound used to start at the exact second while the picture started on the key frame before it."
-    },
-    "published": "2026-11-29T06:57:28Z"
+    "android":  {
+                    "versionCode":  9,
+                    "versionName":  "1.0.18",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.18/IPTV-Player-1.0.18.apk",
+                    "sha256":  "ac1d017127a8e7425e8bfb331cf1cb3379e22253a5fb96b697b02036e3b22ad9",
+                    "size":  5484197,
+                    "notes":  "The title and buttons on the player now disappear by themselves after the next episode starts. Back on the remote goes to the previous screen instead of closing the app; on Home, press Back twice to close."
+                },
+    "ui":  {
+               "version":  "1.0.18",
+               "minCode":  6,
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.18/IPTV-Player-Screens-1.0.18.zip",
+               "sha256":  "87af0df5b17112555bfa726552f417e4086778b8bef867772d0b5dd5bcd03a6e",
+               "size":  35091,
+               "notes":  "The title and buttons on the player now disappear by themselves after the next episode starts. Back on the remote goes to the previous screen instead of closing the app; on Home, press Back twice to close."
+           },
+    "windows":  {
+                    "version":  "1.0.18",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.18/IPTV-Player-Windows-1.0.18.zip",
+                    "sha256":  "df0b35649c250f5877523f66f058cff22e4e7f60c0c0591a4dd70c52b3aebd18",
+                    "size":  61385,
+                    "notes":  "The title and buttons on the player now disappear by themselves after the next episode starts. Back on the remote goes to the previous screen instead of closing the app; on Home, press Back twice to close."
+                },
+    "published":  "2026-12-01T18:08:36Z"
 }
