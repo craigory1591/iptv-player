@@ -1,26 +1,26 @@
 {
     "android":  {
-                    "versionCode":  9,
-                    "versionName":  "1.0.18",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.18/IPTV-Player-1.0.18.apk",
-                    "sha256":  "ac1d017127a8e7425e8bfb331cf1cb3379e22253a5fb96b697b02036e3b22ad9",
-                    "size":  5484197,
-                    "notes":  "The title and buttons on the player now disappear by themselves after the next episode starts. Back on the remote goes to the previous screen instead of closing the app; on Home, press Back twice to close."
+                    "versionCode":  10,
+                    "versionName":  "1.0.19",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.19/IPTV-Player-1.0.19.apk",
+                    "sha256":  "35f2fb65e075199808e57b0f8fc26c5e56315f260c0bf43ac27c44b932431321",
+                    "size":  5487160,
+                    "notes":  "Back during a film or episode takes you to the page you started it from (never out of the app). Up / Down shows the player controls. New film and series pages: big banner, seasons strip and a row of episodes."
                 },
     "ui":  {
-               "version":  "1.0.18",
+               "version":  "1.0.19",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.18/IPTV-Player-Screens-1.0.18.zip",
-               "sha256":  "87af0df5b17112555bfa726552f417e4086778b8bef867772d0b5dd5bcd03a6e",
-               "size":  35091,
-               "notes":  "The title and buttons on the player now disappear by themselves after the next episode starts. Back on the remote goes to the previous screen instead of closing the app; on Home, press Back twice to close."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.19/IPTV-Player-Screens-1.0.19.zip",
+               "sha256":  "2955a1d96fcb0677c3e6cd8b9c28c7ec05a9d1f0023ccff71d0c1f86f264be89",
+               "size":  37596,
+               "notes":  "Back during a film or episode takes you to the page you started it from (never out of the app). Up / Down shows the player controls. New film and series pages: big banner, seasons strip and a row of episodes."
            },
     "windows":  {
-                    "version":  "1.0.18",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.18/IPTV-Player-Windows-1.0.18.zip",
-                    "sha256":  "df0b35649c250f5877523f66f058cff22e4e7f60c0c0591a4dd70c52b3aebd18",
-                    "size":  61385,
-                    "notes":  "The title and buttons on the player now disappear by themselves after the next episode starts. Back on the remote goes to the previous screen instead of closing the app; on Home, press Back twice to close."
+                    "version":  "1.0.19",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.19/IPTV-Player-Windows-1.0.19.zip",
+                    "sha256":  "e0165b1704e541da5e05a5d2dbd4d9fd27b4d6241eb74252f067179398cc48e3",
+                    "size":  63891,
+                    "notes":  "Back during a film or episode takes you to the page you started it from (never out of the app). Up / Down shows the player controls. New film and series pages: big banner, seasons strip and a row of episodes."
                 },
-    "published":  "2026-12-01T18:08:36Z"
+    "published":  "2026-12-02T13:34:17Z"
 }
