@@ -1,26 +1,26 @@
 {
     "android":  {
-                    "versionCode":  12,
-                    "versionName":  "1.1.5",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.5/IPTV-Player-1.1.5.apk",
-                    "sha256":  "ee921e30fb7da61ecd10b62a76634532a6ecef2733fd7ac38b91fcd44763c46c",
-                    "size":  5513895,
-                    "notes":  "Edit profile works (name, pictures, your own photo, posters from your shows). New Series / New Films and category rows show the newest 200."
+                    "versionCode":  13,
+                    "versionName":  "1.1.7",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.7/IPTV-Player-1.1.7.apk",
+                    "sha256":  "7065e88c02d9fbd4d3162beb64841de2eb34a19a7630339321a6891d52c14000",
+                    "size":  5515765,
+                    "notes":  "Download all My List series / films (Home and My List), showing the total size and free space first."
                 },
     "ui":  {
-               "version":  "1.1.6",
+               "version":  "1.1.7",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.6/IPTV-Player-Screens-1.1.6.zip",
-               "sha256":  "e0d5a2d7264c4e09d54e317e394a568c3f00d65f6feaaa89c35e759275ac1b0b",
-               "size":  59791,
-               "notes":  "Download All Seasons button. My List shows Series and Films separately, A to Z."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.7/IPTV-Player-Screens-1.1.7.zip",
+               "sha256":  "121b00fbcf1e97a5a7de7e2d98b78d64c7a4a942b2f7e7f68fde7ed4380878cf",
+               "size":  61447,
+               "notes":  "Download all My List series / films (Home and My List), showing the total size and free space first."
            },
     "windows":  {
-                    "version":  "1.1.6",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.6/IPTV-Player-Windows-1.1.6.zip",
-                    "sha256":  "ead9ff32aed4af17f9a0fa57a01ee96350e09e41186a07db8e91dc59d3680034",
-                    "size":  88455,
-                    "notes":  "Download All Seasons button. My List shows Series and Films separately, A to Z."
+                    "version":  "1.1.7",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.7/IPTV-Player-Windows-1.1.7.zip",
+                    "sha256":  "ea10deaf1e01723d8499c6153bec8e3a8f282862c5058d2885349aa748a369bc",
+                    "size":  90292,
+                    "notes":  "Download all My List series / films (Home and My List), showing the total size and free space first."
                 },
-    "published":  "2026-12-02T15:08:15Z"
+    "published":  "2026-12-02T15:14:33Z"
 }
