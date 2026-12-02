@@ -8,19 +8,19 @@
                     "notes":  "Back during a film or episode takes you to the page you started it from (never out of the app). Up / Down shows the player controls. New film and series pages: big banner, seasons strip and a row of episodes."
                 },
     "ui":  {
-               "version":  "1.0.19",
+               "version":  "1.0.20",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.19/IPTV-Player-Screens-1.0.19.zip",
-               "sha256":  "2955a1d96fcb0677c3e6cd8b9c28c7ec05a9d1f0023ccff71d0c1f86f264be89",
-               "size":  37596,
-               "notes":  "Back during a film or episode takes you to the page you started it from (never out of the app). Up / Down shows the player controls. New film and series pages: big banner, seasons strip and a row of episodes."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.20/IPTV-Player-Screens-1.0.20.zip",
+               "sha256":  "e949a98b2e55efe12b4842d5e477a9fc3aa3bdf1ade9d1952e2aecc769c94e5a",
+               "size":  39283,
+               "notes":  "New black and red look, and a new Home page: big Continue watching banner, quick buttons and rows."
            },
     "windows":  {
-                    "version":  "1.0.19",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.19/IPTV-Player-Windows-1.0.19.zip",
-                    "sha256":  "e0165b1704e541da5e05a5d2dbd4d9fd27b4d6241eb74252f067179398cc48e3",
-                    "size":  63891,
-                    "notes":  "Back during a film or episode takes you to the page you started it from (never out of the app). Up / Down shows the player controls. New film and series pages: big banner, seasons strip and a row of episodes."
+                    "version":  "1.0.20",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.0.20/IPTV-Player-Windows-1.0.20.zip",
+                    "sha256":  "dbd5446b4ca2a84f36689594c62db63691e472771cc74ec2499fbbc3218c5fb8",
+                    "size":  65578,
+                    "notes":  "New black and red look, and a new Home page: big Continue watching banner, quick buttons and rows."
                 },
-    "published":  "2026-12-02T13:34:17Z"
+    "published":  "2026-12-02T13:45:09Z"
 }
