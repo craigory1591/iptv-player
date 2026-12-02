@@ -8,19 +8,19 @@
                     "notes":  "Edit profile works (name, pictures, your own photo, posters from your shows). New Series / New Films and category rows show the newest 200."
                 },
     "ui":  {
-               "version":  "1.1.5",
+               "version":  "1.1.6",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.5/IPTV-Player-Screens-1.1.5.zip",
-               "sha256":  "586ab57a51319945695001e85d8415142bfdeadf644f768022d553118dd13b68",
-               "size":  59420,
-               "notes":  "Edit profile works (name, pictures, your own photo, posters from your shows). New Series / New Films and category rows show the newest 200."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.6/IPTV-Player-Screens-1.1.6.zip",
+               "sha256":  "e0d5a2d7264c4e09d54e317e394a568c3f00d65f6feaaa89c35e759275ac1b0b",
+               "size":  59791,
+               "notes":  "Download All Seasons button. My List shows Series and Films separately, A to Z."
            },
     "windows":  {
-                    "version":  "1.1.5",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.5/IPTV-Player-Windows-1.1.5.zip",
-                    "sha256":  "bad6d38d8b8d8bbd56e20b73ec30d2ae2fc5f16e40341a245d9a810091e3d751",
-                    "size":  88084,
-                    "notes":  "Edit profile works (name, pictures, your own photo, posters from your shows). New Series / New Films and category rows show the newest 200."
+                    "version":  "1.1.6",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.6/IPTV-Player-Windows-1.1.6.zip",
+                    "sha256":  "ead9ff32aed4af17f9a0fa57a01ee96350e09e41186a07db8e91dc59d3680034",
+                    "size":  88455,
+                    "notes":  "Download All Seasons button. My List shows Series and Films separately, A to Z."
                 },
-    "published":  "2026-12-02T15:04:28Z"
+    "published":  "2026-12-02T15:08:15Z"
 }
