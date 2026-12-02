@@ -8,19 +8,19 @@
                     "notes":  "New look: profiles (each with their own My List and Continue watching), Top 20 rows, trailer previews, Clips, Search, Notifications for new arrivals, and Downloads to watch without the internet. New film and series pages with a season dropdown and download buttons."
                 },
     "ui":  {
-               "version":  "1.1.1",
+               "version":  "1.1.2",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.1/IPTV-Player-Screens-1.1.1.zip",
-               "sha256":  "c42e0c65b68eceb4a1855fc60a45d413ef84a96612d5d3e98865e75d89d27495",
-               "size":  57482,
-               "notes":  "Gentler on your provider (asks for two things at a time), counts back on Series / Films / Live TV / My List, clearer message when a provider refuses (403)."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.2/IPTV-Player-Screens-1.1.2.zip",
+               "sha256":  "6aa2463250a22e58dd26aadbd145457692c41df42924d5b696d091d8ffad57fe",
+               "size":  57557,
+               "notes":  "Closing a trailer stops its picture and sound."
            },
     "windows":  {
-                    "version":  "1.1.1",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.1/IPTV-Player-Windows-1.1.1.zip",
-                    "sha256":  "f78c2c04b72c75ce2f3577245d761ac4b6093edd38b39d5d1bf2b1c62335e16a",
-                    "size":  85294,
-                    "notes":  "Gentler on your provider (asks for two things at a time), counts back on Series / Films / Live TV / My List, clearer message when a provider refuses (403)."
+                    "version":  "1.1.2",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.2/IPTV-Player-Windows-1.1.2.zip",
+                    "sha256":  "99ec7b4be2c14b62707b681a65ba4a34e2f2dbf812df98e6833eedee5a2a2c8b",
+                    "size":  85371,
+                    "notes":  "Closing a trailer stops its picture and sound."
                 },
-    "published":  "2026-12-02T14:45:05Z"
+    "published":  "2026-12-02T14:48:03Z"
 }
