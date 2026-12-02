@@ -8,19 +8,19 @@
                     "notes":  "New look: profiles (each with their own My List and Continue watching), Top 20 rows, trailer previews, Clips, Search, Notifications for new arrivals, and Downloads to watch without the internet. New film and series pages with a season dropdown and download buttons."
                 },
     "ui":  {
-               "version":  "1.1.2",
+               "version":  "1.1.3",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.2/IPTV-Player-Screens-1.1.2.zip",
-               "sha256":  "6aa2463250a22e58dd26aadbd145457692c41df42924d5b696d091d8ffad57fe",
-               "size":  57557,
-               "notes":  "Closing a trailer stops its picture and sound."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.3/IPTV-Player-Screens-1.1.3.zip",
+               "sha256":  "cc0e17983ab45f48378dec26ed37626b9dce383168412bb263a029d6ac83c9e4",
+               "size":  58031,
+               "notes":  "Computer: scroll bars and left / right arrows on every row."
            },
     "windows":  {
-                    "version":  "1.1.2",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.2/IPTV-Player-Windows-1.1.2.zip",
-                    "sha256":  "99ec7b4be2c14b62707b681a65ba4a34e2f2dbf812df98e6833eedee5a2a2c8b",
-                    "size":  85371,
-                    "notes":  "Closing a trailer stops its picture and sound."
+                    "version":  "1.1.3",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.3/IPTV-Player-Windows-1.1.3.zip",
+                    "sha256":  "55dd9f4b88c5b08cbf3d067401e6c1dca9a4d49f558899e56040e638655e1788",
+                    "size":  85845,
+                    "notes":  "Computer: scroll bars and left / right arrows on every row."
                 },
-    "published":  "2026-12-02T14:48:03Z"
+    "published":  "2026-12-02T14:55:06Z"
 }
