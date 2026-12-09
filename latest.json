@@ -1,26 +1,26 @@
 {
     "android":  {
-                    "versionCode":  13,
-                    "versionName":  "1.1.7",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.7/IPTV-Player-1.1.7.apk",
-                    "sha256":  "7065e88c02d9fbd4d3162beb64841de2eb34a19a7630339321a6891d52c14000",
-                    "size":  5515765,
-                    "notes":  "Download all My List series / films (Home and My List), showing the total size and free space first."
+                    "versionCode":  14,
+                    "versionName":  "1.2.0",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.2.0/IPTV-Player-1.2.0.apk",
+                    "sha256":  "14becec982abcfb5656fba7880b9d26708145abc0ecf9b8cdbf3fa6ef2fa0471",
+                    "size":  5520087,
+                    "notes":  "Update and Clear cache buttons at the top; Channels you watched stay removed (plus Clear all); Firestick stays on the app when paused or finished; Send playlists from the computer to the Firestick with a code (Playlists \u003e Get from computer)."
                 },
     "ui":  {
-               "version":  "1.1.8",
+               "version":  "1.2.0",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.8/IPTV-Player-Screens-1.1.8.zip",
-               "sha256":  "b9be21050cfe133457e4913d71ba50c9631d0ee322ee70bdceb4b4e2671ff4af",
-               "size":  61560,
-               "notes":  "Phone / tablet: the My List, Trailer, Download Season and Download All Seasons buttons no longer overlap."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.2.0/IPTV-Player-Screens-1.2.0.zip",
+               "sha256":  "1acddd48700fcc7a0b6c00b822c5a997fa3c1ee249f11547883b5e3c1276065b",
+               "size":  64935,
+               "notes":  "Update and Clear cache buttons at the top; Channels you watched stay removed (plus Clear all); Firestick stays on the app when paused or finished; Send playlists from the computer to the Firestick with a code (Playlists \u003e Get from computer)."
            },
     "windows":  {
-                    "version":  "1.1.8",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.1.8/IPTV-Player-Windows-1.1.8.zip",
-                    "sha256":  "a28e5867dcc44cfb1b6dd29ebed7bf404235cf61632230dc9afe3b22048764ac",
-                    "size":  90405,
-                    "notes":  "Phone / tablet: the My List, Trailer, Download Season and Download All Seasons buttons no longer overlap."
+                    "version":  "1.2.0",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.2.0/IPTV-Player-Windows-1.2.0.zip",
+                    "sha256":  "d486e99df805a757a9a6e82936023bef80b72c076a12ddae2fed4a9f694b19ab",
+                    "size":  93930,
+                    "notes":  "Update and Clear cache buttons at the top; Channels you watched stay removed (plus Clear all); Firestick stays on the app when paused or finished; Send playlists from the computer to the Firestick with a code (Playlists \u003e Get from computer)."
                 },
-    "published":  "2026-12-02T15:20:34Z"
+    "published":  "2026-12-09T14:59:46Z"
 }
