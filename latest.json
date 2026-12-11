@@ -1,26 +1,26 @@
 {
     "android":  {
-                    "versionCode":  14,
-                    "versionName":  "1.2.0",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.2.0/IPTV-Player-1.2.0.apk",
-                    "sha256":  "14becec982abcfb5656fba7880b9d26708145abc0ecf9b8cdbf3fa6ef2fa0471",
-                    "size":  5520087,
-                    "notes":  "Update and Clear cache buttons at the top; Channels you watched stay removed (plus Clear all); Firestick stays on the app when paused or finished; Send playlists from the computer to the Firestick with a code (Playlists \u003e Get from computer)."
+                    "versionCode":  15,
+                    "versionName":  "1.2.2",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.2.2/IPTV-Player-1.2.2.apk",
+                    "sha256":  "0cbc298ccb73db75785e7fb047a6f14def825b40912b6d68ca68d19c13fe9447",
+                    "size":  5524491,
+                    "notes":  "Never goes black or drops to the Fire TV home: the screen stays on while the player is up (playing or paused); if the Firestick frees memory, the episode carries on (Back goes to the show page); episodes keep playing on to the next one even when the provider\u0027s episode length is wrong; the computer\u0027s screen no longer sleeps while the player is open."
                 },
     "ui":  {
-               "version":  "1.2.1",
+               "version":  "1.2.2",
                "minCode":  6,
-               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.2.1/IPTV-Player-Screens-1.2.1.zip",
-               "sha256":  "db4ce50746652f815fca00dcd2329aa689e1c4c41c01af2677671f9285383c4e",
-               "size":  65119,
-               "notes":  "Show and film names under every poster; Send to Firestick uses a numbers-only code and the computer warns if it\u0027s wrong; faster pickup."
+               "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.2.2/IPTV-Player-Screens-1.2.2.zip",
+               "sha256":  "1c5f92b75fa198f6a048910f8355cd77cf6ea921fda0385bcad1742c2becfead",
+               "size":  66019,
+               "notes":  "Never goes black or drops to the Fire TV home: the screen stays on while the player is up (playing or paused); if the Firestick frees memory, the episode carries on (Back goes to the show page); episodes keep playing on to the next one even when the provider\u0027s episode length is wrong; the computer\u0027s screen no longer sleeps while the player is open."
            },
     "windows":  {
-                    "version":  "1.2.1",
-                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.2.1/IPTV-Player-Windows-1.2.1.zip",
-                    "sha256":  "7a7ddd01ceb61d7200b27bf1984da38fd40e7d198aa04224507b3d91ef07b2c1",
-                    "size":  94114,
-                    "notes":  "Show and film names under every poster; Send to Firestick uses a numbers-only code and the computer warns if it\u0027s wrong; faster pickup."
+                    "version":  "1.2.2",
+                    "url":  "https://github.com/craigory1591/iptv-player/releases/download/v1.2.2/IPTV-Player-Windows-1.2.2.zip",
+                    "sha256":  "ca4cdee0611b0b9f31f9bcf840c16be61f8b1f0e1c377e7f5182298d516f9d68",
+                    "size":  95428,
+                    "notes":  "Never goes black or drops to the Fire TV home: the screen stays on while the player is up (playing or paused); if the Firestick frees memory, the episode carries on (Back goes to the show page); episodes keep playing on to the next one even when the provider\u0027s episode length is wrong; the computer\u0027s screen no longer sleeps while the player is open."
                 },
-    "published":  "2026-12-09T15:14:15Z"
+    "published":  "2026-12-11T01:10:30Z"
 }
